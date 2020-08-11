@@ -23,7 +23,7 @@
 | `id`  | integer  | not null, primary key |
 | `description` | string | not null |
 | `category` | string | not null |
-| `amount` | float | not null |
+| `amount` | integer | not null |
 | `split` | string | not null |
 | `author_id`| integer | not null, indexed, foreign key |
 | `pay_partner_id` | integer | not null, indexed, foreign key |
