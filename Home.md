@@ -1,6 +1,6 @@
 # Welcome to the split-pies wiki!
 
-### Schema
+### [https://github.com/birbmaaan/split-pies/wiki/Schema](Schema)
 
 ### State shape
 
