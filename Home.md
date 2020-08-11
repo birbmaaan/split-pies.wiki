@@ -1,7 +1,7 @@
 # Welcome to the split-pies wiki!
 
-### [https://github.com/birbmaaan/split-pies/wiki/Schema](Schema)
+### [Schema](https://github.com/birbmaaan/split-pies/wiki/Schema)
 
-### State shape
+### [State Shape](https://github.com/birbmaaan/split-pies/wiki/State-Shape)
 
 ### [MVP List](https://github.com/birbmaaan/split-pies/wiki/MVP-List)
