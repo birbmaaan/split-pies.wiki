@@ -1,7 +1,11 @@
-# Welcome to the split-pies wiki!
+Welcome to the SplitPies wiki!
 
-### [Schema](https://github.com/birbmaaan/split-pies/wiki/Schema)
+# SplitPies Design Documents
 
-### [State Shape](https://github.com/birbmaaan/split-pies/wiki/State-Shape)
+[SplitPies Live](https://github.com/birbmaaan/split-pies/wiki/Home/)
 
-### [MVP List](https://github.com/birbmaaan/split-pies/wiki/MVP-List)
+* [Schema](https://github.com/birbmaaan/split-pies/wiki/Schema)
+
+* [State Shape](https://github.com/birbmaaan/split-pies/wiki/State-Shape)
+
+* [MVP List](https://github.com/birbmaaan/split-pies/wiki/MVP-List)
