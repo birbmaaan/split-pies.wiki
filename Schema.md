@@ -25,10 +25,12 @@
 | `category` | string | not null |
 | `amount` | float | not null |
 | `author_id`| integer | not null, indexed, foreign key |
+| `other_user_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `author_id` references `users`
+* `other_user_id` references `users`
 
 ## `comments`
 
