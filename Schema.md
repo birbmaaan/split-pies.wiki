@@ -28,7 +28,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* author_id references users
+* `author_id` references `users`
 
 ## `comments`
 
@@ -41,5 +41,5 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* author_id references users
-* bill_id references bills
+* `author_id` references `users`
+* `bill_id` references `bills`
