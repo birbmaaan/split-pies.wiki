@@ -1,3 +1,6 @@
+# MVP List
+
+SplitPies, a Splitwise clone, is an application that allows users to keep track of financial transactions between friends to better facilitate paying situations like restaurant tabs.
 
 ## 1. Hosting on Heroku (8/18/2020)
 * App is hosted on Heroku
