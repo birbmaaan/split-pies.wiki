@@ -1,3 +1,4 @@
+```
 {
   entities: {
     users: {
@@ -68,3 +69,4 @@
     commentErrors: []
   }
 }
+```
