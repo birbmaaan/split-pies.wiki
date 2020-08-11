@@ -28,7 +28,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* index on `author_id`
+* author_id references users
 
 ## `comments`
 
@@ -37,21 +37,8 @@
 | `id`  | integer  | not null, primary key |
 | `author_id` | string | not null, indexed, foreign key |
 | `bill_id`| string | not null, indexed, foreign key |
-| `parent_comment_id` | integer | not null, indexed, unique, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* index on `author_id`
-* index on `bill_id`
-* index on `parent_comment_id`
-
-## `groups`
-
-| **column name**  | **data type**  | **details** |
-|---|---|---|
-| `id`  | integer  | not null, primary key |
-| `creator_id` | string | not null, indexed, foreign key |
-| `_id`| string | not null, indexed, foreign key |
-| `parent_comment_id` | integer | not null, indexed, unique, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
+* author_id references users
+* bill_id references bills
