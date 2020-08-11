@@ -37,6 +37,7 @@
 | `id`  | integer  | not null, primary key |
 | `author_id` | string | not null, indexed, foreign key |
 | `bill_id`| string | not null, indexed, foreign key |
+| `content` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
