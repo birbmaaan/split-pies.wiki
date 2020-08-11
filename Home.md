@@ -4,4 +4,4 @@
 
 ### State shape
 
-### MVP List
+### [MVP List](https://github.com/birbmaaan/split-pies/wiki/MVP-List)
