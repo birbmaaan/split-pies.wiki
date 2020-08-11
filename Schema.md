@@ -24,22 +24,23 @@
 | `description` | string | not null |
 | `category` | string | not null |
 | `amount` | float | not null |
+| `split` | string | not null |
 | `author_id`| integer | not null, indexed, foreign key |
-| `other_user_id` | integer | not null, indexed, foreign key |
+| `pay_partner_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `author_id` references `users`
-* `other_user_id` references `users`
+* `pay_partner_id` references `users`
 
 ## `comments`
 
 | **column name**  | **data type**  | **details** |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
-| `author_id` | string | not null, indexed, foreign key |
-| `bill_id`| string | not null, indexed, foreign key |
-| `content` | text | not null |
+| `content` | string | not null |
+| `author_id` | integer | not null, indexed, foreign key |
+| `bill_id`| integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
