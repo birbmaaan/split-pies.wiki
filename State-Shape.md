@@ -1,4 +1,4 @@
-```
+``` javascript
 {
   entities: {
     users: {
@@ -24,37 +24,37 @@
         description: "magic carpet ride",
         category: "travel",
         amount: 2.50,
-        author_id: 2,
-        other_user_id: 10
+        authorId: 2,
+        payPartnerId: 10
       },
       2: {
         id: 2,
         description: "pokeballs",
         category: "daily expenses",
         amount: 7,
-        author_id: 2,
-        other_user_id: 151
+        authorId: 2,
+        payPartnerId: 151
       },
       3: {
         id: 3,
         description: "blue pills",
         category: "mental health",
         amount: 100,
-        author_id: 1,
-        other_user_id: 9
+        authorId: 1,
+        payPartnerId: 9
       }
     },
     comments: {
       1: {
         id: 1,
-        author_id: 2,
-        bill_id: 2,
+        authorId: 2,
+        billId: 2,
         content: "love it"
       },
       2: {
         id: 2,
-        author_id: 1,
-        bill_id: 1,
+        authorId: 1,
+        billId: 1,
         content: "where's my money?"
       }
     }
@@ -63,10 +63,10 @@
     currentUser: 1
   },
   errors: {
-    userErrors: [],
-    sessionErrors: [],
-    billErrors: [],
-    commentErrors: []
+    userErrors: ["username cannot be blank", "password cannot be blank", "email cannot be blank"],
+    sessionErrors: ["Incorrect username or password"],
+    billErrors: ["Please select a split for your bill", "Please enter an amount"],
+    commentErrors: ["Please write a message for your comment"]
   }
 }
 ```
