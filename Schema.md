@@ -66,5 +66,3 @@
 
 * `user_id` references `users`
 * `pending_friend_id` references `users`
-
-Schema: The only thing that you're missing is a way of keeping track of friends. It should be a joins table between users, but also think about how you would need to implement friend requests and how thats represented in your backend.
