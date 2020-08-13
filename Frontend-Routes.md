@@ -18,10 +18,14 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/api/users/:userid`
   * `BillIndex`
     * `BillIndexItem`
+      * `CommentIndex`
+        * `CommentIndexItem`
   * `FriendIndex`
     * `FriendIndexItem`
   * `TransactionHistory`
     * `BillIndexItem`
+       * `CommentIndex`
+        * `CommentIndexItem`
 * `/api/bills/new`
   * `BillForm`
 * `/api/bills/:billId/edit`
