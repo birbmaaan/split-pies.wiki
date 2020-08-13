@@ -16,7 +16,7 @@
         username: 'streetrat',
         email: 'princeali@gmail.com'
         friendsIds: [1],
-        pendingFriendsIds: []
+        pendingFriendsIds: [],
         numberOfFriends: 1,
         numberOfPendingFriends: 0
       },
@@ -25,7 +25,7 @@
         username: 'besttrainer',
         email: 'ash.ketchum@gmail.com'
         friendsIds: [],
-        pendingFriendsIds: [1, 2] 
+        pendingFriendsIds: [1, 2], 
         numberOfFriends: 0,
         numberOfPendingFriends: 2
       }
