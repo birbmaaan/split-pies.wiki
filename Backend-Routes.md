@@ -23,7 +23,7 @@
 
 ### `friends`
 * `POST /api/friends` - creates a new friend
-# `DELETE /api/friends` - unfriends a friend
+* `DELETE /api/friends` - unfriends a friend
 
 ### `groups`
 * `POST /api/groups` - creates a group
