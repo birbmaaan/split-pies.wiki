@@ -32,6 +32,8 @@
 
 * `author_id` references `users`
 * `pay_partner_id` references `users`
+* index on `author_id, unique: true`
+* index on `pay_partner_id, unique: true`
 
 ## `comments`
 
@@ -46,6 +48,8 @@
 
 * `author_id` references `users`
 * `bill_id` references `bills`
+* index on `author_id, unique: true`
+* index on `bill_id, unique: true`
 
 ## `friends`
 | **column name**  | **data type**  | **details** |
@@ -55,5 +59,6 @@
 | `friend_id` | integer | not null, foreign key, indexed with user_id |
 | `pending` | boolean | not null |
 
-* `user_id` references `users'
+* `user_id` references `users`
 * `friend_id` references `users`
+* index on `[friend_id, user_id], unique: true`
