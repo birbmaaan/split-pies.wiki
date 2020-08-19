@@ -55,8 +55,9 @@
 | **column name**  | **data type**  | **details** |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
-| `user_id` | integer | not null, foreign key, indexed with friend_id |
+| `user_id` | integer | not null, foreign key, indexed with friend_id, invited_friend_id |
 | `friend_id` | integer | not null, foreign key, indexed with user_id |
+| `invited_friend_id` | integer | not null, foreign key, indexed with user_id |
 | `pending` | boolean | not null |
 
 * `user_id` references `users`
