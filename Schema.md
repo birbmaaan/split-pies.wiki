@@ -62,3 +62,11 @@
 * `user_id` references `users`
 * `friend_id` references `users`
 * index on `[friend_id, user_id], unique: true`
+
+## `pending_users`
+| **column name**  | **data type**  | **details** |
+|---|---|---|
+| `id`  | integer  | not null, primary key |
+| `email` | string | not null, indexed, unique |
+
+* index on `email, unique: true`
