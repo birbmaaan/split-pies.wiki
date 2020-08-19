@@ -63,7 +63,7 @@
 * `friend_id` references `users`
 * index on `[friend_id, user_id], unique: true`
 
-## `pending_users`
+## `invited_users`
 | **column name**  | **data type**  | **details** |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
