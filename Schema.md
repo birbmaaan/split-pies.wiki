@@ -5,14 +5,14 @@
 | **column name**  | **data type**  | **details** |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
-| `username` | string | not null, indexed, unique |
+| `name` | string | not null, default: "FirstName" |
 | `email` | string | not null, indexed, unique |
+| `registered` | boolean | not null, default: true | 
 | `password_digest`| string | not null |
 | `session_token` | string | not null, indexed, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
@@ -55,19 +55,10 @@
 | **column name**  | **data type**  | **details** |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
-| `user_id` | integer | not null, foreign key, indexed with friend_id, invited_friend_id |
+| `user_id` | integer | not null, foreign key, indexed with friend_id |
 | `friend_id` | integer | not null, foreign key, indexed with user_id |
-| `invited_friend_id` | integer | not null, foreign key, indexed with user_id |
 | `pending` | boolean | not null |
 
 * `user_id` references `users`
 * `friend_id` references `users`
 * index on `[friend_id, user_id], unique: true`
-
-## `invited_users`
-| **column name**  | **data type**  | **details** |
-|---|---|---|
-| `id`  | integer  | not null, primary key |
-| `email` | string | not null, indexed, unique |
-
-* index on `email, unique: true`
