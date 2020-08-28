@@ -2,7 +2,7 @@ Welcome to the SplitPies wiki!
 
 # SplitPies Design Documents
 
-[SplitPies Live](https://github.com/birbmaaan/split-pies/wiki/Home/)
+[SplitPies Live](https://split-pies.herokuapp.com/#/)
 
 * [Schema](https://github.com/birbmaaan/split-pies/wiki/Schema)
 
